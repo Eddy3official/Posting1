@@ -23,7 +23,7 @@ TARGET_COMMUNITIES = [
     "hive-183959",
 ]
 BASE_TAGS = ["history", "stories", "steemexclusive"]
-MIN_RC_THRESHOLD = 60.0
+MIN_RC_THRESHOLD = 100.0
 
 STEEM_NODES = [
     "https://api.moecki.online",
