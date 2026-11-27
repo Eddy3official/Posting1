@@ -2,8 +2,8 @@ name: Steem Daily Posting Bot
 
 on:
   schedule:
-    # Runs daily at 06:00 UTC (09:00 EAT)
-    - cron: '0 6 * * *'
+    # Runs daily at 06:00 UTC (13:00 EAT)
+    - cron: '0 10 * * *'
   workflow_dispatch:
 
 concurrency:
